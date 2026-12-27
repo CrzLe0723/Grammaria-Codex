@@ -50,10 +50,6 @@ export default defineConfig({
       provider: 'local'
     },
 
-    editLink: {
-      pattern: 'https://github.com/CrzLe0723/Grammaria-Wiki/edit/main/docs/:path',
-      text: 'Suggest an edit on GitHub'
-    },
 
     docFooter: {
       prev: 'Previous article',
